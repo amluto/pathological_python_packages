@@ -1,0 +1,25 @@
+version = 1
+revision = 3
+requires-python = ">=3.12"
+
+[manifest]
+members = [
+    "dist-package-1",
+    "dist-package-2",
+    "pathological-python-packages",
+]
+
+[[package]]
+name = "dist-package-1"
+version = "0.1.0"
+source = { editable = "packages/dist_package_1" }
+
+[[package]]
+name = "dist-package-2"
+version = "0.1.0"
+source = { editable = "packages/dist_package_2" }
+
+[[package]]
+name = "pathological-python-packages"
+version = "0.1.0"
+source = { virtual = "." }
